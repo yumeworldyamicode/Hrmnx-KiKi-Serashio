@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /dm-login.html
+Disallow: /dm-signup.html
+Disallow: /artist-dm.html
+Disallow: /artist-dms.html
+Disallow: /patreon-verify.html
+
+Sitemap: https://yumeworldyamicode.github.io/Hrmnx-KiKi-Serashio/sitemap.xml
